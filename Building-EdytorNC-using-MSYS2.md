@@ -5,7 +5,7 @@ for these operating systems.
 
 Note that the following instructions show the build of the 64-bit version. If
 you need to build the 32-bit version, replace x86_64 with i686, for example,
-type mingw-w64-x86_64-gcc instead of mingw-w64-i686-gcc. Read more about
+type mingw-w64-i686-gcc instead of mingw-w64-x86_64-gcc. Read more about
 [naming packages][MSYS2-package-naming].
 
 One more important note: if an error occurs at some point (just an error,
