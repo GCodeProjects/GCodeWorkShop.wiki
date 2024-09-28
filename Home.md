@@ -1,1 +1,1 @@
-Welcome to the edytornc wiki!
+Welcome to the GCodeWorkShop wiki!

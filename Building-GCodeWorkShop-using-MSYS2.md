@@ -52,9 +52,9 @@ our home directory, unzip it, and jump to the resulting project directory.
 Then we run `qmake` and `make` to build the application.
 
     cd ~
-    wget https://github.com/u-235/edytornc/archive/refs/heads/master.zip
+    wget https://github.com/GCodeProjects/GCodeWorkShop/archive/refs/heads/master.zip
     unzip master.zip
-    cd edytornc-master
+    cd GCodeWorkShop-master
     qmake -r
     make -j4
 
@@ -64,21 +64,21 @@ appear in the project directory.
 Running the application
 -----------------------
 
-So, you are in the `~/edytornc-master` directory and it's time to test run
+So, you are in the `~/GCodeWorkShop-master` directory and it's time to test run
 the application. After running the command
 
-    bin/release/edytornc.exe
+    bin/release/gcodeworkshop.exe
 
 the application window should appear and you can be congratulated on
 successfully building the application. However, if you try to start the
 application from an explorer, you will get a warning that some dlls required
 for the application are missing. To fix this problem, we are going to copy the
-application and all necessary files into `C:/EdytorNC`. To do so we launch the
+application and all necessary files into `C:/GCodeWorkShop`. To do so we launch the
 script
 
     install/MSYS2-deploy.sh
 
-The application is now available at `C:/EdytorNC/bin/edytornc.exe` and a link
+The application is now available at `C:/GCodeWorkShop/bin/gcodeworkshop.exe` and a link
 can be created on the desktop for easy launch.
 
 
